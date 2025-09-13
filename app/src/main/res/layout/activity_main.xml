@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0C0F16"
+    android:padding="16dp">
+<!--    #0A0A0F-->
+    <!-- Top App Bar -->
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="right"
+        android:layout_alignParentTop="true"
+        android:padding="10dp">
+
+        <!-- Menu (3 lines) -->
+        <ImageView
+            android:id="@+id/menuIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            android:contentDescription="Menu"
+            app:tint="@android:color/white" />
+</LinearLayout>
+
+    <!-- Center Logo -->
+
+    <!-- Ask Anything Input -->
+
+    <ImageView
+        android:id="@+id/logoView"
+        android:layout_width="167dp"
+        android:layout_height="147dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="110dp"
+        android:layout_marginTop="257dp"
+        android:layout_marginEnd="118dp"
+        android:layout_marginBottom="312dp"
+        android:contentDescription="App Logo"
+        android:src="@drawable/ai_logo" />
+
+    <EditText
+        android:id="@+id/inputAsk"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="13dp"
+        android:background="@drawable/rounded_input"
+        android:drawablePadding="10dp"
+        android:hint="Ask Anything..."
+        android:hintTextColor="#80F1E9E9"
+        android:padding="10dp"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
+
+</RelativeLayout>
